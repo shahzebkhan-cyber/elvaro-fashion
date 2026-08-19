@@ -43,7 +43,7 @@ export default function SiteFooter() {
                 { label: "Instagram", href: "https://instagram.com" },
                 { label: "Facebook", href: "https://facebook.com" },
                 { label: "TikTok", href: "https://tiktok.com" },
-                { label: "WhatsApp", href: "https://wa.me/923001234567" },
+                { label: "WhatsApp", href: "https://wa.me/923168863042" },
               ].map((s) => (
                 <a
                   key={s.label}
