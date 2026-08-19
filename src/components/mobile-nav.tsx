@@ -72,8 +72,16 @@ export default function MobileNav() {
 
         <div className="border-t border-black/10 px-6 py-5 text-[12px] text-black/60">
           <p>Need help? Call us</p>
-          <a href="tel:+923001234567" className="font-medium text-black">
-            +92 300 1234567
+          <a href="tel:+923168863042" className="font-medium text-black">
+            +92 316 8863042
+<a
+  href="https://wa.me/923168863042"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="mt-2 block font-medium text-green-600"
+>
+  WhatsApp: 0316 8863042
+</a>
           </a>
         </div>
       </div>

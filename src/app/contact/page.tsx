@@ -5,20 +5,20 @@ import { useState } from "react";
 const CONTACT_INFO = [
   {
     label: "Phone",
-    value: "+92 300 1234567",
-    href: "tel:+923001234567",
+    value: "+92 316 8863042",
+    href: "tel:+923168863042",
     icon: "phone",
   },
   {
     label: "Email",
-    value: "support@elvaro.com",
-    href: "mailto:support@elvaro.com",
+    value: "shahzebkhan031688@gmail.com",
+    href: "mailto:shahzebkhan031688@gmail.com",
     icon: "mail",
   },
   {
     label: "WhatsApp",
-    value: "+92 300 1234567",
-    href: "https://wa.me/923001234567",
+    value: "+92 316 8863042",
+    href: "https://wa.me/923168863042",
     icon: "whatsapp",
   },
 ];
